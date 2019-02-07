@@ -1,0 +1,1 @@
+(This page describe quick start steps from creating a user to adding your first record)
