@@ -32,5 +32,12 @@ The Datahub is primarily geared towards organisations and individuals that work 
 
 Cultural organisations may decide to adopt the application as an on line platform to publish their own metadata. Organisations may also act as a third party aggregator to other cultural organisations and use the Datahub to create a shared publishing solution.
 
+## Out of scope
+
+Datahub is entirely geared towards publishing metadata. The application doesn't implement this functionality:
+
+* Fine grained records management (extensive grouping, hierarchies, etc.).
+* Editing ingested records on a field level.
+* Transforming the data structure of ingested records (i.e via XSLT stylesheets).
 
 
